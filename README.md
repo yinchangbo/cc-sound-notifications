@@ -1,0 +1,74 @@
+# cc-sound-notifications 🔊
+
+Cross-platform sound notifications for Claude Code — hear when tools run, sessions start, agents complete, and more.
+
+**Built-in:** 7 core sounds ready out of the box.  
+**Full set:** Run `generate-sounds.py` to get 30+ event sounds via ElevenLabs TTS.
+
+## Supported Platforms
+
+| Platform | Playback | Sound Generation |
+|----------|----------|-----------------|
+| Windows 10/11 | ✅ winsound | ✅ Python + ffmpeg |
+| macOS | ✅ afplay | ✅ Python + ffmpeg |
+| Linux | ❌ not supported | ❌ not supported |
+
+## Quick Install
+
+```bash
+claude plugin install github:yincb/cc-sound-notifications
+```
+
+## Setup
+
+### 1. Add permission (required)
+
+Add this line to your project's `.claude/settings.json` → `permissions.allow`:
+
+```json
+"Bash(python ${CLAUDE_PLUGIN_ROOT}/scripts/hooks.py)"
+```
+
+### 2. Generate full sounds (optional)
+
+```bash
+# Get free API key: https://elevenlabs.io/app/settings/api-keys
+claude plugin config cc-sound-notifications
+# Set your elevenlabs_api_key, then:
+python ${CLAUDE_PLUGIN_ROOT}/scripts/generate-sounds.py
+```
+
+For Chinese sounds: `python ${CLAUDE_PLUGIN_ROOT}/scripts/generate-sounds.py --language zh`
+
+### 3. Restart Claude Code
+
+That's it. You'll hear sounds on session start, tool execution, and more.
+
+## Configuration
+
+Disable specific sounds by creating `hooks-config.local.json` in the plugin's `config/` directory:
+
+```json
+{
+  "disableSessionStartHook": false,
+  "disablePreToolUseHook": true
+}
+```
+
+See `config/hooks-config.json` for all available options.
+
+## Core Sounds (built-in)
+
+| Event | When |
+|-------|------|
+| SessionStart | Session begins |
+| Stop | User stops Claude |
+| SessionEnd | Session ends |
+| PreToolUse | Before tool execution |
+| PostToolUse | After tool completion |
+| SubagentStart | Sub-agent launched |
+| SubagentStop | Sub-agent finished |
+
+## License
+
+MIT

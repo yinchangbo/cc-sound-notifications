@@ -1,0 +1,8 @@
+{
+  "_comment": "将以下条目合并到目标项目的 .claude/settings.json → permissions.allow 数组中",
+  "permissions": {
+    "allow": [
+      "Bash(python ${CLAUDE_PLUGIN_ROOT}/scripts/hooks.py)"
+    ]
+  }
+}

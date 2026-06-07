@@ -1,0 +1,18 @@
+{
+  "disableSessionStartHook": false,
+  "disableStopHook": false,
+  "disableSessionEndHook": false,
+  "disablePretoolUseHook": false,
+  "disablePosttoolUseHook": false,
+  "disableSubagentStartHook": false,
+  "disableSubagentStopHook": false,
+  "disablePostToolUseFailureHook": false,
+  "disableNotificationHook": false,
+  "disablePreCompactHook": false,
+  "disablePostCompactHook": false,
+  "disableSetupHook": true,
+  "disableTaskCreatedHook": false,
+  "disableTaskCompletedHook": false,
+  "disableInstructionsLoadedHook": true,
+  "disableLogging": true
+}

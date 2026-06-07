@@ -9,19 +9,17 @@
   "userConfig": {
     "language": {
       "type": "string",
+      "title": "提示音语言",
       "description": "提示音语言 (zh / en)",
       "default": "zh",
-      "enum": ["zh", "en"]
+      "options": ["zh", "en"]
     },
     "elevenlabs_api_key": {
       "type": "string",
+      "title": "ElevenLabs API Key",
       "description": "ElevenLabs API Key（可选，仅生成完整音效时需要）。获取: https://elevenlabs.io/app/settings/api-keys",
       "required": false,
       "sensitive": true
     }
-  },
-  "hooks": ["hooks.json"],
-  "dependencies": {
-    "system": ["python >= 3.9"]
   }
 }

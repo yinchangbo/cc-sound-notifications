@@ -4,7 +4,6 @@
   "description": "跨平台音效通知系统 — Claude Code 操作事件配音，支持中英双语。内置 7 个核心音效开箱即用，运行生成脚本可获全部 30+ 事件音效。",
   "author": { "name": "YCB" },
   "license": "MIT",
-  "minCliVersion": "2.1.80",
   "keywords": ["sound", "notification", "hooks", "audio", "tts", "中文"],
   "userConfig": {
     "language": {

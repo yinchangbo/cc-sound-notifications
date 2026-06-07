@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+sounds/*/*.mp3
+sounds/*/*.wav
+!sounds/sessionstart/*
+!sounds/stop/*
+!sounds/sessionend/*
+!sounds/pretooluse/*
+!sounds/posttooluse/*
+!sounds/subagentstart/*
+!sounds/subagentstop/*
+.env
+config/hooks-config.local.json

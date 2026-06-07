@@ -69,6 +69,26 @@ See `config/hooks-config.json` for all available options.
 | SubagentStart | Sub-agent launched |
 | SubagentStop | Sub-agent finished |
 
+## Uninstall
+
+```bash
+claude plugin uninstall cc-sound-notifications
+# Aliases: claude plugin remove cc-sound-notifications / claude plugin rm cc-sound-notifications
+```
+
+### Manual cleanup
+
+1. Remove the permission line you added from `.claude/settings.json` → `permissions.allow`:
+   ```json
+   "Bash(python ${CLAUDE_PLUGIN_ROOT}/scripts/hooks.py)"
+   ```
+
+2. (Optional) Clear plugin cache:
+   - Windows: delete `%USERPROFILE%\.claude\plugins\cache\github\yincb\cc-sound-notifications\`
+   - macOS: `rm -rf ~/.claude/plugins/cache/github/yincb/cc-sound-notifications/`
+
+> **Note:** If the `uninstall` command reports a scope error, manually remove `cc-sound-notifications` from the `enabledPlugins` object in `~/.claude/settings.json`.
+
 ## License
 
 MIT

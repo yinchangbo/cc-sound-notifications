@@ -67,6 +67,26 @@ python ${CLAUDE_PLUGIN_ROOT}/scripts/generate-sounds.py --language zh
 | SubagentStart | 子代理启动 |
 | SubagentStop | 子代理结束 |
 
+## 卸载
+
+```bash
+claude plugin uninstall cc-sound-notifications
+# 别名: claude plugin remove cc-sound-notifications / claude plugin rm cc-sound-notifications
+```
+
+### 手动清理
+
+1. 从项目的 `.claude/settings.json` → `permissions.allow` 中删除之前添加的：
+   ```json
+   "Bash(python ${CLAUDE_PLUGIN_ROOT}/scripts/hooks.py)"
+   ```
+
+2. （可选）清除插件缓存：
+   - Windows: 删除 `%USERPROFILE%\.claude\plugins\cache\github\yincb\cc-sound-notifications\`
+   - macOS: `rm -rf ~/.claude/plugins/cache/github/yincb/cc-sound-notifications/`
+
+> **注意：** 如果卸载命令报 scope 错误，直接编辑 `~/.claude/settings.json`，从 `enabledPlugins` 对象中删除 `cc-sound-notifications` 条目即可。
+
 ## 许可证
 
 MIT

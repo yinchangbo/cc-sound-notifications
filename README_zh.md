@@ -16,7 +16,16 @@ Claude Code 跨平台音效通知插件 — 会话启动、工具执行、子代
 ## 快速安装
 
 ```bash
-claude plugin install github:yincb/cc-sound-notifications
+# 1. 注册市场源（每台机器一次）
+/plugin marketplace add yinchangbo/cc-sound-notifications
+
+# 2. 安装插件
+/plugin install cc-sound-notifications@yinchangbo-cc-sound-notifications
+```
+
+或本地路径安装（开发/测试）：
+```bash
+claude plugin install /path/to/cc-sound-notifications
 ```
 
 ## 配置步骤

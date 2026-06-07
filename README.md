@@ -16,7 +16,16 @@ Cross-platform sound notifications for Claude Code — hear when tools run, sess
 ## Quick Install
 
 ```bash
-claude plugin install github:yincb/cc-sound-notifications
+# 1. Register the marketplace (once per machine)
+/plugin marketplace add yinchangbo/cc-sound-notifications
+
+# 2. Install the plugin
+/plugin install cc-sound-notifications@yinchangbo-cc-sound-notifications
+```
+
+Or install from local path (dev/testing):
+```bash
+claude plugin install /path/to/cc-sound-notifications
 ```
 
 ## Setup

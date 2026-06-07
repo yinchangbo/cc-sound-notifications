@@ -1,0 +1,9 @@
+{
+  "name": "yinchangbo-cc-sound-notifications",
+  "description": "CC Sound Notifications marketplace — 跨平台 Claude Code 音效通知插件",
+  "plugins": {
+    "cc-sound-notifications": {
+      "source": "./"
+    }
+  }
+}

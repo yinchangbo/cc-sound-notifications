@@ -10,9 +10,8 @@
     "language": {
       "type": "string",
       "title": "提示音语言",
-      "description": "提示音语言 (zh / en)",
-      "default": "zh",
-      "options": ["zh", "en"]
+      "description": "提示音语言: zh (中文) 或 en (英文)",
+      "default": "zh"
     },
     "elevenlabs_api_key": {
       "type": "string",

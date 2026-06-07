@@ -1,9 +1,13 @@
 {
   "name": "yinchangbo-cc-sound-notifications",
+  "owner": {
+    "name": "yinchangbo"
+  },
   "description": "CC Sound Notifications marketplace — 跨平台 Claude Code 音效通知插件",
-  "plugins": {
-    "cc-sound-notifications": {
+  "plugins": [
+    {
+      "name": "cc-sound-notifications",
       "source": "./"
     }
-  }
+  ]
 }
